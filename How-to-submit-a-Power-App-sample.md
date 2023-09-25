@@ -1,14 +1,13 @@
 This post will guide you through how we can best accept your sample contribution for the Power Apps gallery.
 
-[Why](https://github.com/pnp/powerapps-samples/wiki/How-to-submit-a-Power-App-sample#why)
-To make your app reusable, so that more people can benefit from it, we want to share the source code files. To be able to get the source files, you will need to use the Power Platform CLI to extract all files from the solution.
+Why to make your app reusable, so that more people can benefit from it, we want to share the source code files. To be able to get the source files, you will need to use the Power Platform CLI to extract all files from the solution.
 
 By using solutions, you have the ability to add multiple components to your solution. You don't have to only have a Power App, but you can also combine it with a dataverse table or a cloud flow.
 
-[Prerequisites](https://github.com/pnp/powerapps-samples/wiki/How-to-submit-a-Power-App-sample#prerequisites)
+[Prerequisites](#)
 To unpack the source code for your solution, you will need to use the Power Platform CLI. The easiest way install the Power Platform CLI, is by installing the [Power Platform Tools for Visual Studio Code](https://aka.ms/pac/docs#install-using-power-platform-tools-for-visual-studio-code). This means you will also have to install [Visual Studio Code](https://code.visualstudio.com/Download).
 
-[Clone the solution](https://github.com/pnp/powerapps-samples/wiki/How-to-submit-a-Power-App-sample#clone-the-solution)
+[Clone the solution](#)
 Open up Visual Studio Code
 
 Open a terminal by going to Terminal > New Terminal or by using ctrl + backtick
@@ -28,7 +27,7 @@ The --processCanvasApps is used to unpack the canvas apps that might be in your 
 
 Please note that you will now find all source code files in that new folder. You can open the folder in [Visual Studio Code](https://code.visualstudio.com/Download).
 
-[Create the folder structure](https://github.com/pnp/powerapps-samples/wiki/How-to-submit-a-Power-App-sample#create-the-folder-structure)
+[Create the folder structure](#)
 Create a folder matching the name of your sample under the samples folder.
 
 The sample folder should contain the following folder structure:
@@ -60,5 +59,3 @@ Well done! Now you can submit these source code files as a sample. Please, use t
 Fork the [365Connect Sample Solutions repository](https://github.com/365ConnectCommunity/sample-solutions)
 commit your files
 Pull Request using by filling out the PR template
-
-Sharing Is Caring 💖
